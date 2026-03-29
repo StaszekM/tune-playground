@@ -1,0 +1,39 @@
+[project]
+name = "tune-playground"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "mlflow>=3.10.1",
+    "ray[tune]>=2.54.1",
+    "torch>=2.5.1",
+    "torchvision>=0.20.1",
+]
+
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu121", marker = "sys_platform != 'darwin'" }
+]
+torchvision = [
+  { index = "pytorch-cu121", marker = "sys_platform != 'darwin'" }
+]
+torchaudio = [
+  { index = "pytorch-cu121", marker = "sys_platform != 'darwin'" }
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.8",
+    "ty>=0.0.26",
+]
+
+[tool.pyright]
+typeCheckingMode = "off"

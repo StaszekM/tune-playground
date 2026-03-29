@@ -1,0 +1,15 @@
+{
+  "python.languageServer": "Pylance",
+  "ty.disableLanguageServices": true,
+  "ty.importStrategy": "fromEnvironment",
+  "[python]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "explicit",
+      "source.organizeImports": "explicit"
+    },
+    "editor.defaultFormatter": "charliermarsh.ruff"
+  },
+  "ty.inlayHints.variableTypes": false,
+  "ty.inlayHints.callArgumentNames": false
+}
